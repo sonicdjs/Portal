@@ -1,0 +1,672 @@
+/*
+====================================================================
+Sonic Entertainment — DJ Event Planner Client Portal Custom CSS
+Designed to match sonicdjs.com: modern, polished, wedding-forward,
+clean, energetic, and easy for clients to use.
+
+Upload/host this file and paste the file URL into:
+DJEP > Website Tools > Client Portal > Appearance > Custom Theme CSS
+====================================================================
+*/
+
+/* ---------- Sonic Brand Variables ---------- */
+:root {
+  --sonic-black: #070707;
+  --sonic-charcoal: #111111;
+  --sonic-soft-black: #191919;
+  --sonic-white: #ffffff;
+  --sonic-off-white: #f7f5f0;
+  --sonic-warm-gray: #ded8ce;
+  --sonic-mid-gray: #6e6a64;
+  --sonic-gold: #caa65a;
+  --sonic-gold-light: #e4c46d;
+  --sonic-gold-dark: #92723b;
+  --sonic-alert: #b6422c;
+  --sonic-radius: 18px;
+  --sonic-shadow: 0 18px 50px rgba(0, 0, 0, 0.16);
+  --sonic-soft-shadow: 0 10px 28px rgba(0, 0, 0, 0.10);
+  --sonic-font: "Inter", "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --sonic-heading: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Base Page Styling ---------- */
+html,
+body {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(202, 166, 90, 0.18), transparent 32rem),
+    linear-gradient(135deg, #070707 0%, #141414 46%, #2a2216 100%) !important;
+  color: var(--sonic-charcoal) !important;
+  font-family: var(--sonic-font) !important;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ---------- Main Layout Wrappers ---------- */
+#container,
+#main,
+#wrapper,
+.page,
+.portal,
+.portal-wrapper,
+.clientportal,
+.client-portal,
+.content,
+.main-content,
+.container {
+  max-width: 1180px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+#container,
+#wrapper,
+.portal-wrapper,
+.clientportal,
+.client-portal {
+  padding: 22px !important;
+}
+
+#main,
+.main,
+.content,
+.main-content,
+#content,
+.portal-content,
+.card,
+.panel,
+.box,
+.module,
+.well,
+table:not(.calendar):not(.ui-datepicker-calendar) {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid rgba(202, 166, 90, 0.25) !important;
+  border-radius: var(--sonic-radius) !important;
+  box-shadow: var(--sonic-shadow) !important;
+}
+
+#main,
+.main,
+.content,
+.main-content,
+#content,
+.portal-content {
+  padding: 30px !important;
+  overflow: hidden;
+}
+
+/* ---------- Header / Logo Area ---------- */
+#header,
+.header,
+.portal-header,
+.client-header,
+.branding,
+.logo-area {
+  background: rgba(7, 7, 7, 0.88) !important;
+  border: 1px solid rgba(202, 166, 90, 0.34) !important;
+  border-radius: 22px !important;
+  box-shadow: var(--sonic-shadow) !important;
+  padding: 22px 26px !important;
+  margin: 20px auto 22px !important;
+  max-width: 1180px;
+}
+
+#header img,
+.header img,
+.portal-header img,
+.client-header img,
+.branding img,
+.logo-area img {
+  max-height: 86px !important;
+  width: auto !important;
+}
+
+/* ---------- Typography ---------- */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+legend,
+.title,
+.page-title,
+.section-title {
+  color: var(--sonic-black) !important;
+  font-family: var(--sonic-heading) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+h1,
+.page-title {
+  font-size: clamp(2rem, 4vw, 3.25rem) !important;
+  margin: 0 0 18px !important;
+}
+
+h2,
+.section-title {
+  font-size: clamp(1.55rem, 2.8vw, 2.25rem) !important;
+}
+
+h3 {
+  font-size: 1.25rem !important;
+}
+
+p,
+li,
+td,
+th,
+label,
+input,
+select,
+textarea {
+  font-family: var(--sonic-font) !important;
+}
+
+p,
+li,
+td,
+label {
+  color: #292725 !important;
+}
+
+small,
+.help,
+.helptext,
+.description,
+.note,
+.hint {
+  color: var(--sonic-mid-gray) !important;
+}
+
+/* ---------- Welcome Text / Intro Blocks ---------- */
+.welcome,
+.welcome-text,
+.intro,
+.alert-info,
+.instructions,
+.message,
+.notice {
+  background:
+    linear-gradient(135deg, rgba(17, 17, 17, 0.96), rgba(40, 31, 18, 0.96)) !important;
+  color: var(--sonic-white) !important;
+  border: 1px solid rgba(228, 196, 109, 0.38) !important;
+  border-radius: 22px !important;
+  padding: 26px !important;
+  margin-bottom: 24px !important;
+  box-shadow: var(--sonic-soft-shadow) !important;
+}
+
+.welcome *,
+.welcome-text *,
+.intro *,
+.alert-info *,
+.instructions *,
+.message *,
+.notice * {
+  color: var(--sonic-white) !important;
+}
+
+.welcome a,
+.welcome-text a,
+.intro a,
+.alert-info a,
+.instructions a,
+.message a,
+.notice a {
+  color: var(--sonic-gold-light) !important;
+}
+
+/* ---------- Navigation Tabs / Menu ---------- */
+ul.nav,
+.nav,
+.tabs,
+.tabnav,
+.menu,
+.portal-menu,
+#nav,
+#menu {
+  background: rgba(7, 7, 7, 0.92) !important;
+  border: 1px solid rgba(202, 166, 90, 0.28) !important;
+  border-radius: 999px !important;
+  padding: 8px !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  box-shadow: var(--sonic-soft-shadow) !important;
+}
+
+.nav li,
+.tabs li,
+.menu li,
+#nav li,
+#menu li {
+  list-style: none !important;
+  margin: 0 !important;
+}
+
+.nav a,
+.tabs a,
+.menu a,
+#nav a,
+#menu a,
+a.nav-link,
+.tab a {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 11px 18px !important;
+  border-radius: 999px !important;
+  color: var(--sonic-white) !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  letter-spacing: 0.01em;
+  transition: all 180ms ease;
+}
+
+.nav a:hover,
+.tabs a:hover,
+.menu a:hover,
+#nav a:hover,
+#menu a:hover,
+a.nav-link:hover,
+.tab a:hover,
+.nav .active a,
+.tabs .active a,
+.menu .active a,
+#nav .active a,
+#menu .active a,
+a.active,
+.selected a {
+  background: linear-gradient(135deg, var(--sonic-gold-light), var(--sonic-gold)) !important;
+  color: var(--sonic-black) !important;
+  transform: translateY(-1px);
+}
+
+/* ---------- Buttons ---------- */
+button,
+.button,
+.btn,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+a.button,
+a.btn,
+.submit,
+.loginbutton {
+  appearance: none;
+  background: linear-gradient(135deg, var(--sonic-gold-light), var(--sonic-gold)) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 10px 22px rgba(146, 114, 59, 0.28) !important;
+  color: var(--sonic-black) !important;
+  cursor: pointer;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--sonic-font) !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.01em;
+  min-height: 46px;
+  padding: 12px 22px !important;
+  text-decoration: none !important;
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+button:hover,
+.button:hover,
+.btn:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+a.button:hover,
+a.btn:hover,
+.submit:hover,
+.loginbutton:hover {
+  filter: brightness(1.04);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(146, 114, 59, 0.36) !important;
+}
+
+.btn-secondary,
+.button.secondary,
+a.secondary,
+input.secondary {
+  background: var(--sonic-charcoal) !important;
+  color: var(--sonic-white) !important;
+  border: 1px solid rgba(202, 166, 90, 0.45) !important;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: var(--sonic-gold-dark) !important;
+  font-weight: 700;
+}
+
+a:hover {
+  color: var(--sonic-black) !important;
+}
+
+/* ---------- Forms ---------- */
+form,
+.form,
+fieldset {
+  border-radius: var(--sonic-radius) !important;
+}
+
+fieldset {
+  border: 1px solid rgba(202, 166, 90, 0.28) !important;
+  padding: 22px !important;
+  margin-bottom: 22px !important;
+  background: rgba(247, 245, 240, 0.74) !important;
+}
+
+legend {
+  padding: 0 10px !important;
+}
+
+label {
+  display: inline-block;
+  font-weight: 800 !important;
+  margin-bottom: 7px !important;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select,
+textarea {
+  background: var(--sonic-white) !important;
+  border: 1px solid rgba(17, 17, 17, 0.18) !important;
+  border-radius: 14px !important;
+  color: var(--sonic-black) !important;
+  font-size: 1rem !important;
+  min-height: 46px;
+  padding: 12px 14px !important;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+  width: auto;
+  max-width: 100%;
+}
+
+textarea {
+  min-height: 130px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--sonic-gold) !important;
+  box-shadow: 0 0 0 4px rgba(202, 166, 90, 0.22) !important;
+  outline: none !important;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--sonic-gold);
+}
+
+/* ---------- Tables / Planning Forms ---------- */
+table {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden;
+  width: 100%;
+}
+
+th,
+thead td,
+table .header,
+table .heading {
+  background: var(--sonic-charcoal) !important;
+  color: var(--sonic-white) !important;
+  font-weight: 900 !important;
+  padding: 14px !important;
+}
+
+td {
+  border-bottom: 1px solid rgba(17, 17, 17, 0.08) !important;
+  padding: 13px 14px !important;
+}
+
+tr:nth-child(even) td {
+  background: rgba(247, 245, 240, 0.72) !important;
+}
+
+tr:hover td {
+  background: rgba(228, 196, 109, 0.14) !important;
+}
+
+/* ---------- Status / Alerts ---------- */
+.alert,
+.error,
+.warning,
+.success,
+.confirmation,
+.updated,
+.info {
+  border-radius: 16px !important;
+  border: 1px solid rgba(202, 166, 90, 0.28) !important;
+  padding: 16px 18px !important;
+  box-shadow: var(--sonic-soft-shadow) !important;
+}
+
+.success,
+.confirmation,
+.updated {
+  background: #eef8ef !important;
+  color: #1e5a30 !important;
+}
+
+.error,
+.warning {
+  background: #fff2ec !important;
+  color: #8b2d1d !important;
+}
+
+/* ---------- Login Page Polish ---------- */
+.login,
+#login,
+.loginbox,
+.login-box,
+.login-container {
+  max-width: 520px !important;
+  margin: 36px auto !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid rgba(202, 166, 90, 0.34) !important;
+  border-radius: 24px !important;
+  box-shadow: var(--sonic-shadow) !important;
+  padding: 32px !important;
+}
+
+.login h1,
+#login h1,
+.loginbox h1,
+.login-box h1 {
+  text-align: center;
+}
+
+/* ---------- Event Cards / Dashboard Blocks ---------- */
+.event,
+.event-card,
+.dashboard-card,
+.tile,
+.widget,
+.portal-box,
+.client-box {
+  background: var(--sonic-white) !important;
+  border: 1px solid rgba(202, 166, 90, 0.24) !important;
+  border-radius: 20px !important;
+  box-shadow: var(--sonic-soft-shadow) !important;
+  padding: 22px !important;
+  margin-bottom: 18px !important;
+}
+
+.event:hover,
+.event-card:hover,
+.dashboard-card:hover,
+.tile:hover,
+.widget:hover,
+.portal-box:hover,
+.client-box:hover {
+  transform: translateY(-2px);
+  transition: transform 180ms ease;
+}
+
+/* ---------- Progress / Planning Completion ---------- */
+.progress,
+.progressbar,
+.progress-bar-wrapper {
+  background: rgba(17, 17, 17, 0.12) !important;
+  border-radius: 999px !important;
+  overflow: hidden;
+}
+
+.progress-bar,
+.progress .bar,
+.progressbar .bar,
+.complete,
+.completed {
+  background: linear-gradient(90deg, var(--sonic-gold), var(--sonic-gold-light)) !important;
+  color: var(--sonic-black) !important;
+  font-weight: 900 !important;
+}
+
+/* ---------- Footer ---------- */
+#footer,
+.footer,
+.portal-footer {
+  color: rgba(255, 255, 255, 0.78) !important;
+  font-size: 0.95rem;
+  margin: 28px auto !important;
+  max-width: 1180px;
+  text-align: center;
+}
+
+#footer a,
+.footer a,
+.portal-footer a {
+  color: var(--sonic-gold-light) !important;
+}
+
+/* ---------- Mobile Friendly ---------- */
+@media (max-width: 768px) {
+  #container,
+  #wrapper,
+  .portal-wrapper,
+  .clientportal,
+  .client-portal {
+    padding: 12px !important;
+  }
+
+  #main,
+  .main,
+  .content,
+  .main-content,
+  #content,
+  .portal-content,
+  .login,
+  #login,
+  .loginbox,
+  .login-box,
+  .login-container {
+    padding: 20px !important;
+    border-radius: 18px !important;
+  }
+
+  ul.nav,
+  .nav,
+  .tabs,
+  .tabnav,
+  .menu,
+  .portal-menu,
+  #nav,
+  #menu {
+    border-radius: 20px !important;
+    justify-content: stretch;
+  }
+
+  .nav a,
+  .tabs a,
+  .menu a,
+  #nav a,
+  #menu a,
+  a.nav-link,
+  .tab a {
+    width: 100%;
+  }
+
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    font-size: 0.95rem !important;
+  }
+
+  input,
+  select,
+  textarea,
+  button,
+  .button,
+  .btn {
+    width: 100% !important;
+  }
+}
+
+/* ---------- Print Friendly Planning Forms ---------- */
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  #header,
+  .header,
+  .portal-header,
+  .client-header,
+  ul.nav,
+  .nav,
+  .tabs,
+  .menu,
+  #nav,
+  #menu,
+  #footer,
+  .footer,
+  button,
+  .button,
+  .btn {
+    box-shadow: none !important;
+  }
+
+  #main,
+  .main,
+  .content,
+  .main-content,
+  #content,
+  .portal-content,
+  table {
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+  }
+}
